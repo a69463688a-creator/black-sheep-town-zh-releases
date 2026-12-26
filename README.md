@@ -1,10 +1,12 @@
 # 黑羊镇 BLACK SHEEP TOWN 简体中文补丁
 
-**[下载 v0.17.1 安装包（12.6 MiB）](https://github.com/a69463688a-creator/black-sheep-town-zh-releases/raw/refs/heads/main/BST-ZH-v0.17.1.zip)**　·　**[备用下载（仓库 ZIP）](https://github.com/a69463688a-creator/black-sheep-town-zh-releases/archive/refs/tags/v0.17.1.zip)**　·　[使用说明](使用说明.txt)　·　[玩家反馈](https://github.com/a69463688a-creator/black-sheep-town-zh-releases/issues)
+**[下载 v0.17.1 安装包（12.6 MiB）](https://github.com/a69463688a-creator/black-sheep-town-zh-releases/raw/refs/heads/main/BST-ZH-v0.17.1.zip)**　·　**[GitHub 备用归档](https://github.com/a69463688a-creator/black-sheep-town-zh-releases/archive/refs/tags/v0.17.1.zip)**　·　[使用说明](使用说明.txt)　·　[玩家反馈](https://github.com/a69463688a-creator/black-sheep-town-zh-releases/issues)
+
+**[百度网盘备用下载](https://pan.baidu.com/s/1Zl--Vqtr4nGkwRytcmtRyw?pwd=cg36)**　提取码 `cg36`（永久有效，链接已带提取码）。网盘文件为 `黑羊镇-AI汉化补丁-v0.17.1.zip`，与 GitHub 安装包内容一致，解压一次即可。
 
 适用于 [Steam 日文版](https://store.steampowered.com/app/2101350/) 的 Windows 64 位版本，Build 13300478。请先自行安装原版游戏。此为非官方 AI 翻译与校对稿，覆盖 63 章、29,753 条正文和 211 组词条，欢迎对照日文提出修订意见。
 
-**使用备用下载时，先解压外层 ZIP，再解压其中的 `BST-ZH-v0.17.1.zip`。** 请按文件名选择新版。外层归档中也保留了上一版安装包。
+**使用 GitHub 备用归档时，先解压外层 ZIP，再解压其中的 `BST-ZH-v0.17.1.zip`。** 请按文件名选择新版。外层归档中也保留了上一版安装包。
 
 ## v0.17.1 更新
 
@@ -42,4 +44,4 @@
 
 安装包只含 `BST-ZH.exe` 和 `使用说明.txt`。请保留安装时生成的原版备份，勿叠加修改相同文件的其他补丁。
 
-`BST-ZH-v0.17.1.zip` 的 SHA-256 为 `b612ff40ae1f076b9941bd50f4d14e7cf86bc68ff60db39fd7cb96394829c020`。使用备用下载时请校验内层安装包。
+GitHub 安装包与百度网盘安装包的 SHA-256 均为 `b612ff40ae1f076b9941bd50f4d14e7cf86bc68ff60db39fd7cb96394829c020`。使用 GitHub 备用归档时，请校验内层的 `BST-ZH-v0.17.1.zip`。

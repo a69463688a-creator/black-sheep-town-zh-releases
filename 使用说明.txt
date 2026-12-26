@@ -9,7 +9,14 @@ BLACK SHEEP TOWN 简体中文补丁　0.17.1
   安装器会核对原版和已知记录后继续清理。请勿手动删除原版备份或来历不明的文件。
 • 自动定位失效时，助手会清空旧位置。打开 GitHub 前发现换页时，请核对后再点一次。
   通过原句或编号手动查找仍可使用。
-• 备用下载地址为 https://github.com/a69463688a-creator/black-sheep-town-zh-releases/archive/refs/tags/v0.17.1.zip
+
+备用下载
+
+• 百度网盘（永久有效，提取码 cg36）
+  https://pan.baidu.com/s/1Zl--Vqtr4nGkwRytcmtRyw?pwd=cg36
+  下载「黑羊镇-AI汉化补丁-v0.17.1.zip」，解压一次即可。安装包与 GitHub 直链版一致。
+• GitHub 备用归档
+  https://github.com/a69463688a-creator/black-sheep-town-zh-releases/archive/refs/tags/v0.17.1.zip
   解压外层 ZIP，再解压其中的 BST-ZH-v0.17.1.zip。请按下载页所列的 SHA-256 核对内层文件。
 
 安装和还原
