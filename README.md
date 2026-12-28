@@ -1,6 +1,10 @@
 # 黑羊镇 BLACK SHEEP TOWN 简体中文补丁
 
-**[下载 v0.17.2 安装包（12.6 MiB）](https://github.com/a69463688a-creator/black-sheep-town-zh-releases/releases/download/v0.17.2/BST-ZH-v0.17.2.zip)**　·　[备用下载](https://github.com/a69463688a-creator/black-sheep-town-zh-releases/raw/refs/heads/main/BST-ZH-v0.17.2.zip)　·　[版本归档](https://github.com/a69463688a-creator/black-sheep-town-zh-releases/archive/refs/tags/v0.17.2.zip)　·　[使用说明](使用说明.txt)　·　[玩家反馈](https://github.com/a69463688a-creator/black-sheep-town-zh-releases/issues)
+**[下载 v0.17.2 安装包（12.6 MiB）](https://github.com/a69463688a-creator/black-sheep-town-zh-releases/releases/download/v0.17.2/BST-ZH-v0.17.2.zip)**　·　[GitHub 备用下载](https://github.com/a69463688a-creator/black-sheep-town-zh-releases/raw/refs/heads/main/BST-ZH-v0.17.2.zip)　·　[版本归档](https://github.com/a69463688a-creator/black-sheep-town-zh-releases/archive/refs/tags/v0.17.2.zip)　·　[使用说明](使用说明.txt)　·　[玩家反馈](https://github.com/a69463688a-creator/black-sheep-town-zh-releases/issues)
+
+**[百度网盘下载（永久分享文件夹）](https://pan.baidu.com/s/1EdSmNvZ12mEAixgBtU9DEw?pwd=cg36)**　提取码 `cg36`，链接已带提取码。
+
+打开「黑羊镇-AI汉化补丁」文件夹，下载 `黑羊镇-AI汉化补丁-v0.17.2.zip`。网盘版与 GitHub 附件内容一致，解压一次即可。
 
 适用于 [Steam 日文版](https://store.steampowered.com/app/2101350/) Windows 64 位 Build 13300478。请先安装原版游戏。这是非官方 AI 汉化补丁，覆盖全部 63 章、29,753 条正文和 211 组词条。欢迎对照日文提出修订意见。
 
@@ -16,7 +20,7 @@
 
 ## 开始游玩
 
-首次安装请预留约 400 MB。退出游戏，解压 `BST-ZH-v0.17.2.zip`，双击 `BST-ZH.exe` 并核对游戏目录。选择安装模式，出现「已安装并校验汉化」后通过 Steam 启动游戏。
+首次安装请预留约 400 MB。退出游戏，解压下载的 v0.17.2 安装包，双击 `BST-ZH.exe` 并核对游戏目录。选择安装模式，出现「已安装并校验汉化」后通过 Steam 启动游戏。
 
 | 安装器选项 | 用途 |
 | --- | --- |
@@ -40,12 +44,12 @@
 
 ## 下载与校验
 
-首选下载和备用下载都只需解压一次。若使用「版本归档」，请先解压外层 ZIP，再选其中的 `BST-ZH-v0.17.2.zip` 解压，注意区分旧版。
+从 GitHub 直接下载或从百度网盘下载的安装包都只需解压一次。若使用「版本归档」，请先解压外层 ZIP，再选其中的 `BST-ZH-v0.17.2.zip` 解压，注意区分旧版。
 
-安装包 `BST-ZH-v0.17.2.zip` 的 SHA-256 为 `e668bd79df75af3f960fce6375ee50f2e700726d79683db6976537e32781396f`。请对照安装包本身校验。包内只有 `BST-ZH.exe` 和 `使用说明.txt`。请保留安装时生成的原版备份，勿叠加修改相同文件的其他补丁。
+GitHub 和百度网盘的 v0.17.2 安装包 SHA-256 均为 `e668bd79df75af3f960fce6375ee50f2e700726d79683db6976537e32781396f`。请对照安装包本身校验。包内只有 `BST-ZH.exe` 和 `使用说明.txt`。请保留安装时生成的原版备份，勿叠加修改相同文件的其他补丁。
 
 两个版本都已在原版副本上通过安装、资源回读和还原校验。滚轮操作和长时间阅读后的词条显示尚未在本版实机复测。遇到方框请在反馈中注明词条名称、出现位置和操作步骤。
 
 ## 旧版本
 
-[百度网盘 v0.17.1](https://pan.baidu.com/s/1Zl--Vqtr4nGkwRytcmtRyw?pwd=cg36)　提取码 `cg36`。此永久链接只提供 **旧版 v0.17.1**，不包含本次更新。新版请使用页面顶部的下载入口。
+[百度网盘 v0.17.1](https://pan.baidu.com/s/1Zl--Vqtr4nGkwRytcmtRyw?pwd=cg36)　提取码 `cg36`。原单文件链接继续提供 **旧版 v0.17.1**。下载新版请使用页面顶部的永久分享文件夹。
