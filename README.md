@@ -1,24 +1,22 @@
 # 黑羊镇 BLACK SHEEP TOWN 简体中文补丁
 
-**[下载 v0.17.1 安装包（12.6 MiB）](https://github.com/a69463688a-creator/black-sheep-town-zh-releases/raw/refs/heads/main/BST-ZH-v0.17.1.zip)**　·　**[GitHub 备用归档](https://github.com/a69463688a-creator/black-sheep-town-zh-releases/archive/refs/tags/v0.17.1.zip)**　·　[使用说明](使用说明.txt)　·　[玩家反馈](https://github.com/a69463688a-creator/black-sheep-town-zh-releases/issues)
+**[下载 v0.17.2 安装包（12.6 MiB）](https://github.com/a69463688a-creator/black-sheep-town-zh-releases/releases/download/v0.17.2/BST-ZH-v0.17.2.zip)**　·　[备用下载](https://github.com/a69463688a-creator/black-sheep-town-zh-releases/raw/refs/heads/main/BST-ZH-v0.17.2.zip)　·　[版本归档](https://github.com/a69463688a-creator/black-sheep-town-zh-releases/archive/refs/tags/v0.17.2.zip)　·　[使用说明](使用说明.txt)　·　[玩家反馈](https://github.com/a69463688a-creator/black-sheep-town-zh-releases/issues)
 
-**[百度网盘备用下载](https://pan.baidu.com/s/1Zl--Vqtr4nGkwRytcmtRyw?pwd=cg36)**　提取码 `cg36`（永久有效，链接已带提取码）。网盘文件为 `黑羊镇-AI汉化补丁-v0.17.1.zip`，与 GitHub 安装包内容一致，解压一次即可。
+适用于 [Steam 日文版](https://store.steampowered.com/app/2101350/) Windows 64 位 Build 13300478。请先安装原版游戏。这是非官方 AI 汉化补丁，覆盖全部 63 章、29,753 条正文和 211 组词条。欢迎对照日文提出修订意见。
 
-适用于 [Steam 日文版](https://store.steampowered.com/app/2101350/) 的 Windows 64 位版本，Build 13300478。请先自行安装原版游戏。此为非官方 AI 翻译与校对稿，覆盖 63 章、29,753 条正文和 211 组词条，欢迎对照日文提出修订意见。
+## v0.17.2 更新
 
-**使用 GitHub 备用归档时，先解压外层 ZIP，再解压其中的 `BST-ZH-v0.17.1.zip`。** 请按文件名选择新版。外层归档中也保留了上一版安装包。
+- 阅读时向下滚动一格，效果与单击一次正文相同。向上滚动仍可回看历史记录。
+- 修复连续阅读后部分 Tips 标题、列表和正文中的汉字变成方框的问题。
+- 调整《B型收容所》里一处人物代号和动作的表述，避免误读。
 
-## v0.17.1 更新
+**滚轮设置**　首次使用默认开启。升级时保留原有设置。如果下滚没有反应，请勾选「设置 → 游戏设置 → 滚轮向下推进正文」。
 
-- 还原时如果 `BST-ZH.sha256` 被占用，关闭占用它的程序，再用新版选 **2** 即可继续清理。安装器会确认游戏已恢复原版，并核对残留记录。
-- 自动定位失效时，校对助手会清空旧位置。点击 GitHub 按钮时如果发现已经换页，助手会请你重新核对。手动查找仍可用。
-- 增加备用下载入口。译稿和游戏内设置与 0.17 相同。
-
-**已安装 0.17 并保留当前模式的玩家**，直接改用新版 `BST-ZH.exe` 即可。校对版选 **4** 启动新版助手，无需重新安装。
+**从旧版升级**　包括 v0.17.1 在内，先退出游戏，用新版安装器选 **2** 还原日文。重新打开安装器，选 **1** 安装离线普通版，或选 **4** 安装联网校对版。升级无需删除存档或重置设置。
 
 ## 开始游玩
 
-退出游戏，解压新版补丁，双击 `BST-ZH.exe`，核对游戏目录。从更早版本升级或需要更换模式时，先选 **2** 还原日文，再重新打开安装器。首次安装请预留约 400 MB。安装完成后通过 Steam 启动。
+首次安装请预留约 400 MB。退出游戏，解压 `BST-ZH-v0.17.2.zip`，双击 `BST-ZH.exe` 并核对游戏目录。选择安装模式，出现「已安装并校验汉化」后通过 Steam 启动游戏。
 
 | 安装器选项 | 用途 |
 | --- | --- |
@@ -40,8 +38,14 @@
 
 **隐私提示**　校对版会在游戏本地日志中增加指令类型、章节和页码。关闭助手即可停止读取，换回普通版可停用新增记录。只在点击 GitHub 按钮时，浏览器才会打开带有版本、章节、页码、正文编号和问题类型的链接。助手不自动上传正文、存档、日志或截图。**提交后 GitHub 帐号和反馈内容公开可见**，请勿贴出整页剧本或个人信息。
 
-## 下载校验
+## 下载与校验
 
-安装包只含 `BST-ZH.exe` 和 `使用说明.txt`。请保留安装时生成的原版备份，勿叠加修改相同文件的其他补丁。
+首选下载和备用下载都只需解压一次。若使用「版本归档」，请先解压外层 ZIP，再选其中的 `BST-ZH-v0.17.2.zip` 解压，注意区分旧版。
 
-GitHub 安装包与百度网盘安装包的 SHA-256 均为 `b612ff40ae1f076b9941bd50f4d14e7cf86bc68ff60db39fd7cb96394829c020`。使用 GitHub 备用归档时，请校验内层的 `BST-ZH-v0.17.1.zip`。
+安装包 `BST-ZH-v0.17.2.zip` 的 SHA-256 为 `e668bd79df75af3f960fce6375ee50f2e700726d79683db6976537e32781396f`。请对照安装包本身校验。包内只有 `BST-ZH.exe` 和 `使用说明.txt`。请保留安装时生成的原版备份，勿叠加修改相同文件的其他补丁。
+
+两个版本都已在原版副本上通过安装、资源回读和还原校验。滚轮操作和长时间阅读后的词条显示尚未在本版实机复测。遇到方框请在反馈中注明词条名称、出现位置和操作步骤。
+
+## 旧版本
+
+[百度网盘 v0.17.1](https://pan.baidu.com/s/1Zl--Vqtr4nGkwRytcmtRyw?pwd=cg36)　提取码 `cg36`。此永久链接只提供 **旧版 v0.17.1**，不包含本次更新。新版请使用页面顶部的下载入口。
